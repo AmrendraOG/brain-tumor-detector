@@ -43,12 +43,14 @@ brain-tumor-detector/
 │
 ├── models/
 │   └── model.h5
-│
-├── static/
+│   └── segmentation.pth
 │
 ├── templates/
-│
-├── app.py
+│   └── index.html
+│   └── noSegIndex.html
+│ 
+├── main.py
+├── segmentClassify.py
 ├── requirements.txt
 └── README.md
 ```
