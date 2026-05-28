@@ -91,9 +91,7 @@ models/model.h5
 
 Drive Link:
 
-```bash
 [Models Download](https://drive.google.com/drive/folders/17VePnWkAOd-X6yT6vlhznvtuMy-laFSD?usp=sharing)
-```
 
 ---
 
