@@ -137,7 +137,6 @@ pillow
 ## Future Improvements
 
 * Better UI/UX
-* Confidence score display
 * MRI heatmap visualization
 * Cloud deployment
 * Mobile responsive design
